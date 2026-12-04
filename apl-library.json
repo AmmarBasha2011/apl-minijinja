@@ -1,0 +1,20 @@
+{
+  "name": "minijinja",
+  "package": "minijinja",
+  "version": "1.0.0",
+  "title": "مكتبة minijinja — مكتبة minijinja للغة APL للغة APL",
+  "description": "مكتبة minijinja للغة APL. كلمات عربية للغة APL تلف حزمة minijinja.",
+  "entry": "minijinja_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "minijinja"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "minijinja"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-minijinja"
+}
